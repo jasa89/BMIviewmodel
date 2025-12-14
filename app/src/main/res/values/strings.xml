@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">BMIviewmodel</string>
+    <string name="hr_limits">BMI limits</string>
+    <string name="height">Height</string>
+    <string name="weight">Weight</string>
+    <string name="result_is">"Result is %s - %s "</string>
+
+</resources>
